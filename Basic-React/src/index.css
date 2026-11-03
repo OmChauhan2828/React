@@ -7,7 +7,7 @@
   --accent: #5f278b;
   --accent-bg: rgba(162, 57, 242, 0.1);
   --accent-border: rgba(107, 53, 148, 0.5);
-  --social-bg: rgba(119, 112, 71, 0.5);
+  --social-bg: rgba(230, 196, 8, 0.5);
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
@@ -46,7 +46,7 @@
   }
 
   #social .button-icon {
-    filter: invert(1) brightness(2);
+    filter: invert(1) brightness(3);
   }
 }
 

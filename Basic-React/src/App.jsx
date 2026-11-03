@@ -6,7 +6,7 @@ function Title() {
 }
 
 function Description() {
-  return <p>this is the description</p>;
+  return <p>this is the description of the react application</p>;
 }
 
 function App() {
