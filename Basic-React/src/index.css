@@ -4,7 +4,7 @@
   --bg: #fff;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
-  --accent: #46146d;
+  --accent: #5f278b;
   --accent-bg: rgba(162, 57, 242, 0.1);
   --accent-border: rgba(107, 53, 148, 0.5);
   --social-bg: rgba(119, 112, 71, 0.5);
@@ -17,7 +17,7 @@
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
-  color-scheme: light blue;
+  color-scheme: light rgb(43, 43, 63);
   color: var(--text);
   background: var(--bg);
   font-synthesis: none;
@@ -74,7 +74,7 @@ h2 {
 }
 
 h1 {
-  font-size: 56px;
+  font-size: 66px;
   letter-spacing: -1.68px;
   margin: 32px 0;
   @media (max-width: 1024px) {
@@ -83,11 +83,11 @@ h1 {
   }
 }
 h2 {
-  font-size: 24px;
+  font-size: 20px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
-  @media (max-width: 1024px) {
+  @media (max-width: 1029px) {
     font-size: 20px;
   }
 }
