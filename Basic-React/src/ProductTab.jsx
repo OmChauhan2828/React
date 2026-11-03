@@ -1,7 +1,7 @@
 import Product from "./Product.jsx";
 
 function ProductTab() {
-    return(
+    return (
         <div className="product-tab">
             <Product title="Phone" price={599} />
             <Product title="laptop" price={1299} />
@@ -9,3 +9,5 @@ function ProductTab() {
         </div>
     );
 }
+
+export default ProductTab;
