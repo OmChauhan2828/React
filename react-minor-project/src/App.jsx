@@ -6,8 +6,6 @@ function App() {
     console.log('button clicked');
   };
 
-
-
   return (
     <>
       <h1>Welcome to My React Project</h1>
