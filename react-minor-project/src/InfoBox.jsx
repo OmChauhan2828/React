@@ -4,22 +4,17 @@ import CardContent from '@mui/material/CardContent';
 import CardMedia from '@mui/material/CardMedia';
 import Button from '@mui/material/Button';
 import Typography from '@mui/material/Typography';
+import './InfoBox.css';
 
-export default function InfoBox() {
+export default function InfoBox({ info }) {
     const imageUrl = "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80";
-
-    let info = {
-        city: "London",
-        country: "UK",
-        temperature: 19.24,
-        humidity: 78,
-        sunrise: 1687000000,
-        sunset: 1687050000
-    }
    
     return (
          <div ClassName="InfoBox">
-            <h1>Weather Information-{info.city}, {info.country}</h1>
+          <div className="weatherinfo">
+           <h1>Weather Information-{info.city}, {info.country}</h1>
+           </div>
+        <div className="card-container">     
         <Card sx={{ maxWidth: 345 }}>
       <CardMedia
         sx={{ height: 140 }}
@@ -42,6 +37,7 @@ export default function InfoBox() {
         <Button size="small">Learn More</Button>
       </CardActions>
     </Card>
+    </div>
  </div>
     )
 }; 

@@ -7,7 +7,7 @@ export default function SearchBox() {
     const API_URL ="https://api.openweathermap.org/data/2.5/weather";
     const API_KEY = "c280db80a25771404bc9d4602ddaefd9"; // Replace
 
-    let getweather = async (city) => {
+    let getweather = async (UpdateInfo) => {
        let response = await fetch(`${API_URL}?q=${city}&appid=${API_KEY}&units=metric`);
        let data = await response.json();
        console.log(data);
@@ -20,6 +20,7 @@ export default function SearchBox() {
         sunset: data.sys.sunset
       };
         console.log(result);
+        UpdateInfo(result);
     };
     
     let handleChange=(e) => {
